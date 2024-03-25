@@ -11,19 +11,19 @@ Our project management framework is designed to foster clarity, consistency, and
 
 ### Logs
 
-- [Decision Log](/wiki/Decision-Log): Capture and reflect upon every significant decision made throughout the project.
-- [Engineering Logs](/wiki/Individual-Engineering-Logs): Individual daily logs for engineers to document their work, challenges, and thought processes.
-- [Issue Log](/wiki/Issue-Log): Track and manage issues as they are identified throughout the development process.
-- [Meeting Log](/wiki/Meeting-Log): Record notes and action items from team meetings to ensure alignment and follow-through.
-- [Reflection Log](/wiki/Reflection-Log): Regular introspective logs to assess project progress and team dynamics.
+- [Decision Log](https://github.com/ZIYANGSONG2003/AI-Enhanced-WordPress-Development-Toolkit/tree/main/Project%20Manager/Decision%20Log): Capture and reflect upon every significant decision made throughout the project.
+- [Engineering Logs](https://github.com/ZIYANGSONG2003/AI-Enhanced-WordPress-Development-Toolkit/tree/main/Project%20Manager/Individual%20Engineering%20Logs): Individual daily logs for engineers to document their work, challenges, and thought processes.
+- [Issue Log](https://github.com/ZIYANGSONG2003/AI-Enhanced-WordPress-Development-Toolkit/tree/main/Project%20Manager/Issue%20Log): Track and manage issues as they are identified throughout the development process.
+- [Meeting Log](https://github.com/ZIYANGSONG2003/AI-Enhanced-WordPress-Development-Toolkit/tree/main/Project%20Manager/Meeting%20Log): Record notes and action items from team meetings to ensure alignment and follow-through.
+- [Reflection Log](https://github.com/ZIYANGSONG2003/AI-Enhanced-WordPress-Development-Toolkit/tree/main/Project%20Manager/Reflection%20Log): Regular introspective logs to assess project progress and team dynamics.
 
 ### Design Documents
 
-- [Software Design](/wiki/Software-Design): Detailed documentation of the software's architecture and component design.
+- [Software Design](https://github.com/ZIYANGSONG2003/AI-Enhanced-WordPress-Development-Toolkit/tree/main/Project%20Manager/Software%20Design): Detailed documentation of the software's architecture and component design.
 
 ### Management Matrices
 
-- [Stakeholder Impact and Priority Grid](/wiki/Stakeholder-Impact-and-Priority-Grid): Understand and prioritize the needs and impacts of various stakeholders.
+- [Stakeholder Impact and Priority Grid](https://github.com/ZIYANGSONG2003/AI-Enhanced-WordPress-Development-Toolkit/tree/main/Project%20Manager/Stakeholder%20impact%20and%20priority%20grid): Understand and prioritize the needs and impacts of various stakeholders.
 - [Accountability Matrix](/wiki/Accountability-Matrix): Define clear roles and responsibilities for project team members.
 - [Prioritization Matrix](/wiki/Prioritization-Matrix): A strategic tool for prioritizing tasks and features based on their value and complexity.
 
