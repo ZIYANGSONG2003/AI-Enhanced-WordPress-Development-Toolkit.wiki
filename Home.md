@@ -24,19 +24,19 @@ Our project management framework is designed to foster clarity, consistency, and
 ### Management Matrices
 
 - [Stakeholder Impact and Priority Grid](https://github.com/ZIYANGSONG2003/AI-Enhanced-WordPress-Development-Toolkit/tree/main/Project%20Manager/Stakeholder%20impact%20and%20priority%20grid): Understand and prioritize the needs and impacts of various stakeholders.
-- [Accountability Matrix](/wiki/Accountability-Matrix): Define clear roles and responsibilities for project team members.
-- [Prioritization Matrix](/wiki/Prioritization-Matrix): A strategic tool for prioritizing tasks and features based on their value and complexity.
+- [Accountability Matrix](https://github.com/ZIYANGSONG2003/AI-Enhanced-WordPress-Development-Toolkit/blob/main/Project%20Manager/Accountability%20Matrix.md): Define clear roles and responsibilities for project team members.
+- [Prioritization Matrix](https://github.com/ZIYANGSONG2003/AI-Enhanced-WordPress-Development-Toolkit/blob/main/Project%20Manager/Prioritization%20Matrix.md): A strategic tool for prioritizing tasks and features based on their value and complexity.
 
 ### Development Strategy
 
-- [Minimum Viable Product (MVP)](/wiki/MVP): Outline the approach to defining and delivering the MVP.
-- [Quality Control](/wiki/Quality-Control): Processes and checklists to uphold high-quality standards.
+- [Minimum Viable Product (MVP)](https://github.com/ZIYANGSONG2003/AI-Enhanced-WordPress-Development-Toolkit/blob/main/Project%20Manager/MVP.md): Outline the approach to defining and delivering the MVP.
+- [Quality Control](https://github.com/ZIYANGSONG2003/AI-Enhanced-WordPress-Development-Toolkit/blob/main/Project%20Manager/Quality%20Control.md): Processes and checklists to uphold high-quality standards.
 
 ### Additional Resources
 
-- [Peer Review Criteria](/wiki/Peer-Review-Criteria): Guidelines for conducting effective and constructive peer reviews.
-- [Roles and Responsibilities Playbook](/wiki/Roles-and-Responsibilities-Playbook): A detailed guide to the roles within the team and their corresponding responsibilities.
-- [Statement of Work (SOW)](/wiki/Statement-of-Work): How to draft a clear and detailed Statement of Work for project deliverables.
+- [Peer Review Criteria](https://github.com/ZIYANGSONG2003/AI-Enhanced-WordPress-Development-Toolkit/blob/main/Project%20Manager/Peer%20Review%20Criteria.md): Guidelines for conducting effective and constructive peer reviews.
+- [Roles and Responsibilities Playbook](https://github.com/ZIYANGSONG2003/AI-Enhanced-WordPress-Development-Toolkit/blob/main/Project%20Manager/Roles%20and%20Responsibilities%20Play.md): A detailed guide to the roles within the team and their corresponding responsibilities.
+- [Statement of Work (SOW)](https://github.com/ZIYANGSONG2003/AI-Enhanced-WordPress-Development-Toolkit/blob/main/Project%20Manager/Statement%20of%20work%20(SOW).md): How to draft a clear and detailed Statement of Work for project deliverables.
 
 ## Contributing to the Wiki
 
