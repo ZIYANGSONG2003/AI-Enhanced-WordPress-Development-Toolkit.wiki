@@ -47,6 +47,6 @@ New to the project? Here's where to begin:
 
 ## Need Help?
 
-If you need assistance or have questions regarding the project management framework or any documents, don't hesitate to reach out to the [Project Support Team](/wiki/Project-Support).
+If you need assistance or have questions regarding the project management framework or any documents, don't hesitate to reach out to the [Project Support Team](https://github.com/ZIYANGSONG2003).
 
 We're glad you're here to make WordPress development smarter, faster, and more collaborative. Happy coding!
