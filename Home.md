@@ -41,9 +41,9 @@ Our project management framework is designed to foster clarity, consistency, and
 ## Getting Started
 
 New to the project? Here's where to begin:
-1. [Project Introduction](/wiki/Project-Introduction)
-2. [Setup Guide](/wiki/Setup-Guide)
-3. [First Week Checklist](/wiki/First-Week-Checklist)
+1. [Project Introduction](https://github.com/ZIYANGSONG2003/AI-Enhanced-WordPress-Development-Toolkit/discussions)
+2. [Setup Guide](https://github.com/ZIYANGSONG2003/AI-Enhanced-WordPress-Development-Toolkit/discussions)
+3. [First Week Checklist](https://github.com/ZIYANGSONG2003/AI-Enhanced-WordPress-Development-Toolkit/discussions)
 
 ## Need Help?
 
