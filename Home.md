@@ -38,10 +38,6 @@ Our project management framework is designed to foster clarity, consistency, and
 - [Roles and Responsibilities Playbook](https://github.com/ZIYANGSONG2003/AI-Enhanced-WordPress-Development-Toolkit/blob/main/Project%20Manager/Roles%20and%20Responsibilities%20Play.md): A detailed guide to the roles within the team and their corresponding responsibilities.
 - [Statement of Work (SOW)](https://github.com/ZIYANGSONG2003/AI-Enhanced-WordPress-Development-Toolkit/blob/main/Project%20Manager/Statement%20of%20work%20(SOW).md): How to draft a clear and detailed Statement of Work for project deliverables.
 
-## Contributing to the Wiki
-
-We encourage team members to contribute to the Wiki by updating existing documents and adding new resources that could be beneficial for the project. [Here's how you can contribute](/wiki/Contributing-Guidelines).
-
 ## Getting Started
 
 New to the project? Here's where to begin:
